@@ -80,7 +80,9 @@ class FlujosEftTest {
         esperarTexto("Escribe tu nombre")
         captura("01_registro_errores")
 
-        regla.onNodeWithText("Apoderado").performClick()
+        // El formulario quedó desplazado hacia abajo: primero se vuelve al selector de rol
+        regla.onNodeWithText("Apoderado").performScrollTo().performClick()
+        esperarTexto("¿Quién es tu pupilo/a?")
         escribir("Nombre", "Apoderada Prueba")
         escribir("Correo", "prueba${System.currentTimeMillis()}@mpaz.cl")
         esperarTexto("Zorro Azul", sub = true)
