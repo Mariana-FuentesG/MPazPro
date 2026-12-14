@@ -192,7 +192,7 @@ Respuesta de seguridad de todas las cuentas demo: **`luna`**.
 
 ### 5.3 Pruebas unitarias y cobertura
 
-**Prueba de interfaz en emulador (IE 3.1.1):** `app/src/androidTest/.../FlujosEftTest.kt` recorre registro, recuperación de PIN, perfil y los 4 roles con los dos microservicios encendidos (workflow *Prueba de interfaz (emulador)*). Las 15 capturas quedan en la rama [`evidencia-ui`](../../tree/evidencia-ui/capturas).
+**Prueba de interfaz en emulador (IE 3.1.1):** `app/src/androidTest/.../FlujosEftTest.kt` recorre registro, recuperación de PIN, perfil, los 4 roles y el diccionario (API externa de Wikipedia, en vivo) con los dos microservicios encendidos (workflow *Prueba de interfaz (emulador)*). Las 17 capturas quedan en la rama [`evidencia-ui`](../../tree/evidencia-ui/capturas).
 
 **Sin Android Studio:** al subir el proyecto a GitHub, la pestaña **Actions** ejecuta `.github/workflows/ci.yml`, que compila la app, corre las pruebas de la app y de los dos microservicios y deja para descargar la cobertura JaCoCo y los APK.
 

@@ -166,4 +166,31 @@ class FlujosEftTest {
         captura("15_estudiante_inicio")
         salir("Salir")
     }
+
+    /** IE 3.1.3: la API externa (Wikipedia) se consume en vivo y se muestra en la interfaz. */
+    @Test fun e_diccionarioApiExterna() {
+        // Estudiante: lista cerrada de palabras
+        ingresar("Estudiante", "Zorro Azul", "1234")
+        regla.onNodeWithContentDescription("Diccionario ilustrado").performClick()
+        esperarTexto("Toca una palabra")
+        regla.onNode(hasText("🦅 Cóndor") and hasClickAction()).performScrollTo().performClick()
+        esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)", sub = false)
+        esperarTexto("Cóndor andino")
+        captura("16_diccionario_estudiante_wikipedia")
+        regla.onNodeWithContentDescription("Volver").performClick()
+        esperar(hasContentDescription("Mi perfil"))
+        salir("Salir")
+
+        // Docente: búsqueda libre
+        ingresar("Docente", "Docente Demo 2°A", "2000")
+        regla.onNodeWithContentDescription("Diccionario ilustrado").performClick()
+        esperarTexto("Toca una palabra")
+        escribir("Buscar una palabra", "Volcán")
+        boton("Buscar").performScrollTo().performClick()
+        esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)")
+        captura("17_diccionario_docente_busqueda_libre")
+        regla.onNodeWithContentDescription("Volver").performClick()
+        esperar(hasContentDescription("Mi perfil"))
+        salir()
+    }
 }
