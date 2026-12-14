@@ -1,0 +1,44 @@
+# Genera los dos APK firmados (Mariana y Paulina) y los deja en la carpeta entrega/ del repositorio.
+# Se ejecuta a mano: pestaña Actions → "Generar APK de entrega" → Run workflow.
+name: Generar APK de entrega
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: APK firmado de Mariana
+        run: |
+          chmod +x gradlew
+          ./gradlew clean assembleRelease -Pfirmante=mariana --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk entrega/MPazPro2-release-mariana.apk
+      - name: APK firmado de Paulina
+        run: |
+          ./gradlew clean assembleRelease -Pfirmante=paulina --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk entrega/MPazPro2-release-paulina.apk
+      - name: Verificar firmas
+        run: |
+          APKSIGNER=$(ls $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
+          for f in entrega/MPazPro2-release-*.apk; do
+            echo "== $f" | tee -a firmas.txt
+            $APKSIGNER verify --verbose --print-certs "$f" | grep -E "Verified using|Signer #1 certificate DN" | tee -a firmas.txt
+          done
+          cp firmas.txt entrega/verificacion-firmas.txt
+      - name: Subir los APK a entrega/
+        run: |
+          git rm -q --ignore-unmatch entrega/MPazPro2-release.apk
+          git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git add entrega/
+          git commit -m "build: APK firmados de entrega (Mariana y Paulina) [skip ci]" || echo "Sin cambios"
+          git push

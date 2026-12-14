@@ -1,0 +1,167 @@
+package cl.duoc.mpazpro
+
+import android.graphics.Bitmap
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTextInput
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.FixMethodOrder
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.junit.runners.MethodSorters
+import java.io.File
+
+/**
+ * Prueba de interfaz (IE 3.1.1): recorre en un emulador real las pantallas y flujos del EFT
+ * con los dos microservicios encendidos, y guarda capturas de pantalla como evidencia.
+ */
+@RunWith(AndroidJUnit4::class)
+@FixMethodOrder(MethodSorters.NAME_ASCENDING)
+class FlujosEftTest {
+
+    @get:Rule val regla = createAndroidComposeRule<MainActivity>()
+
+    // ----------------------------------------------------------------- ayudas
+
+    private fun esperar(m: SemanticsMatcher, ms: Long = 30_000) =
+        regla.waitUntil(ms) { regla.onAllNodes(m, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
+
+    private fun esperarTexto(t: String, sub: Boolean = false) = esperar(hasText(t, substring = sub))
+
+    private fun campo(etiqueta: String) = regla.onNode(hasSetTextAction() and hasText(etiqueta))
+
+    private fun escribir(etiqueta: String, valor: String) = campo(etiqueta).performScrollTo().performTextInput(valor)
+
+    private fun boton(texto: String) = regla.onNode(hasText(texto) and hasClickAction())
+
+    private fun captura(nombre: String) {
+        regla.waitForIdle()
+        Thread.sleep(700) // deja terminar las animaciones
+        val bmp = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return
+        val dir = File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "capturas")
+        dir.mkdirs()
+        File(dir, "$nombre.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun ingresar(rol: String, perfil: String, pin: String) {
+        esperarTexto("¿Quién eres?")
+        regla.onNodeWithText(rol).performClick()
+        esperarTexto(perfil)
+        regla.onNodeWithText(perfil).performScrollTo().performClick()
+        escribir("Tu PIN (4 números)", pin)
+        boton("Entrar").performScrollTo().performClick()
+        esperar(hasContentDescription("Mi perfil"))
+    }
+
+    private fun salir(descripcion: String = "Cerrar sesión") {
+        regla.onNodeWithContentDescription(descripcion).performClick()
+        esperarTexto("¿Quién eres?")
+    }
+
+    // ----------------------------------------------------------------- flujos
+
+    @Test fun a_registroDeUsuario() {
+        esperarTexto("Crear cuenta")
+        boton("Crear cuenta").performScrollTo().performClick()
+        esperarTexto("¿Cómo usarás MPAZ PRO?")
+
+        // Enviar vacío: aparecen los errores por campo
+        boton("Crear cuenta").performScrollTo().performClick()
+        esperarTexto("Escribe tu nombre")
+        captura("01_registro_errores")
+
+        regla.onNodeWithText("Apoderado").performClick()
+        escribir("Nombre", "Apoderada Prueba")
+        escribir("Correo", "prueba${System.currentTimeMillis()}@mpaz.cl")
+        esperarTexto("Zorro Azul", sub = true)
+        regla.onNode(hasText("Zorro Azul", substring = true) and hasClickAction()).performScrollTo().performClick()
+        escribir("PIN de 4 números", "1357")
+        escribir("Repite el PIN", "1357")
+        escribir("Respuesta", "sol")
+        captura("02_registro_completo")
+
+        boton("Crear cuenta").performScrollTo().performClick()
+        esperarTexto("¡Cuenta creada!")
+        captura("03_registro_exitoso")
+        regla.onNodeWithText("Ir a ingresar").performClick()
+
+        // La cuenta nueva entra contra ms-usuarios
+        ingresar("Apoderado", "Apoderada Prueba", "1357")
+        esperarTexto("Bienvenido/a, Apoderada Prueba")
+        esperarTexto("Zorro Azul", sub = true)
+        captura("04_apoderada_nueva_inicio")
+        salir()
+    }
+
+    @Test fun b_recuperarPin() {
+        esperarTexto("¿Olvidaste tu PIN?")
+        regla.onNodeWithText("¿Olvidaste tu PIN?").performScrollTo().performClick()
+        esperarTexto("Escribe el correo de tu cuenta", sub = true)
+        escribir("Correo", "docente.b@mpaz.cl")
+        captura("05_recuperar_correo")
+        boton("Continuar").performClick()
+
+        esperarTexto("¿Cómo se llamaba tu primera mascota?")
+        escribir("Tu respuesta", "luna")
+        escribir("Nuevo PIN (4 números)", "2001")
+        escribir("Repite el nuevo PIN", "2001")
+        captura("06_recuperar_pregunta")
+        boton("Cambiar PIN").performScrollTo().performClick()
+
+        esperarTexto("¡Listo! Tu PIN fue cambiado.")
+        captura("07_recuperar_listo")
+        boton("Volver al ingreso").performClick()
+
+        ingresar("Docente", "Docente Demo 2°B", "2001")
+        captura("08_docente_b_con_pin_recuperado")
+        salir()
+    }
+
+    @Test fun c_apoderadoYPerfil() {
+        ingresar("Apoderado", "Apoderado Demo", "4000")
+        esperarTexto("Bienvenido/a, Apoderado Demo")
+        esperarTexto("Búho Verde", sub = true)
+        captura("09_apoderado_inicio")
+
+        regla.onNodeWithContentDescription("Mi perfil").performClick()
+        esperarTexto("Lo que puedes hacer como Apoderado")
+        captura("10_perfil_apoderado")
+
+        regla.onNode(hasText("🦉") and hasClickAction()).performScrollTo().performClick()
+        boton("Guardar cambios").performScrollTo().performClick()
+        esperarTexto("Perfil actualizado")
+        captura("11_perfil_guardado")
+
+        regla.onNodeWithContentDescription("Volver").performClick()
+        esperarTexto("Bienvenido/a", sub = true)
+        salir()
+    }
+
+    @Test fun d_cuatroRoles() {
+        ingresar("Jefatura UTP", "UTP Demo", "1000")
+        captura("12_utp_inicio")
+        regla.onNodeWithContentDescription("Mi perfil").performClick()
+        esperarTexto("Lo que puedes hacer como Jefatura UTP")
+        captura("13_perfil_utp")
+        regla.onNodeWithContentDescription("Volver").performClick()
+        salir()
+
+        ingresar("Docente", "Docente Demo 2°A", "2000")
+        captura("14_docente_inicio")
+        salir()
+
+        ingresar("Estudiante", "Zorro Azul", "1234")
+        captura("15_estudiante_inicio")
+        salir("Salir")
+    }
+}
