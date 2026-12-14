@@ -1,5 +1,6 @@
 package cl.duoc.mpazpro.domain.validation
 
+import cl.duoc.mpazpro.domain.model.Rol
 import java.time.LocalDate
 
 /**
