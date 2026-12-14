@@ -12,6 +12,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
+import androidx.test.espresso.Espresso
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.FixMethodOrder
@@ -177,6 +178,8 @@ class FlujosEftTest {
         esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)", sub = false)
         // El título lo decide Wikipedia (ej. "Vultur gryphus"): basta con que llegue la tarjeta con su fuente
         esperar(hasContentDescription("Escuchar", substring = true) or hasText("Escuchar", substring = true))
+        regla.onNodeWithText("Fuente: Wikipedia en español (licencia CC BY-SA)").performScrollTo()
+        Thread.sleep(3000) // deja cargar la imagen desde Wikimedia
         captura("16_diccionario_estudiante_wikipedia")
         regla.onNodeWithContentDescription("Volver").performClick()
         esperar(hasContentDescription("Mi perfil"))
@@ -189,6 +192,9 @@ class FlujosEftTest {
         escribir("Buscar una palabra", "Volcán")
         boton("Buscar").performScrollTo().performClick()
         esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)")
+        Espresso.closeSoftKeyboard()
+        regla.onNodeWithText("Fuente: Wikipedia en español (licencia CC BY-SA)").performScrollTo()
+        Thread.sleep(3000)
         captura("17_diccionario_docente_busqueda_libre")
         regla.onNodeWithContentDescription("Volver").performClick()
         esperar(hasContentDescription("Mi perfil"))

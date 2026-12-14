@@ -35,7 +35,8 @@ class AppContainer(context: Context) {
     val sesion = SesionRepository()
 
     // Red: un cliente HTTP compartido y un Retrofit por servidor
-    private val http = ApiModule.clienteHttp(registrarTrafico = BuildConfig.DEBUG)
+    /** Cliente HTTP compartido (Retrofit y Coil): lleva el User-Agent que exige Wikimedia. */
+    val http = ApiModule.clienteHttp(registrarTrafico = BuildConfig.DEBUG)
     private val mpazApi = ApiModule.mpazApi(BuildConfig.MPAZ_API_URL, http)
     private val diccionarioApi = ApiModule.diccionarioApi(BuildConfig.DICCIONARIO_URL, http)
     private val usuariosApi = ApiModule.usuariosApi(BuildConfig.USUARIOS_API_URL, http) // EFT: ms-usuarios
