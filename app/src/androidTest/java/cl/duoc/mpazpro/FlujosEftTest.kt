@@ -1,6 +1,7 @@
 package cl.duoc.mpazpro
 
 import android.graphics.Bitmap
+import android.util.Log
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
@@ -56,7 +57,11 @@ class FlujosEftTest {
         File(dir, "$nombre.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
+    /** Marca en el registro del sistema: sirve para poner subtítulos al video del recorrido. */
+    private fun paso(texto: String) { Log.i("MPAZ_PASO", texto) }
+
     private fun ingresar(rol: String, perfil: String, pin: String) {
+        paso("Ingreso como $perfil ($rol)")
         esperarTexto("¿Quién eres?")
         regla.onNodeWithText(rol).performClick()
         esperarTexto(perfil)
@@ -77,9 +82,13 @@ class FlujosEftTest {
         esperarTexto("Crear cuenta")
         esperar(hasContentDescription("Logo de MPAZ PRO 2.º"))
         captura("00_ingreso_logo")
+        paso("Pantalla de ingreso: logo propio y 4 roles")
+        Thread.sleep(1500)
+        paso("Registro de usuario")
         boton("Crear cuenta").performScrollTo().performClick()
         esperarTexto("¿Cómo usarás MPAZ PRO?")
 
+        paso("Validación por campo: errores en rojo")
         // Enviar vacío: aparecen los errores por campo
         boton("Crear cuenta").performScrollTo().performClick()
         esperarTexto("Escribe tu nombre")
@@ -97,6 +106,7 @@ class FlujosEftTest {
         escribir("Respuesta", "sol")
         captura("02_registro_completo")
 
+        paso("POST /api/usuarios → cuenta creada en ms-usuarios")
         boton("Crear cuenta").performScrollTo().performClick()
         esperarTexto("¡Cuenta creada!")
         captura("03_registro_exitoso")
@@ -112,6 +122,7 @@ class FlujosEftTest {
 
     @Test fun b_recuperarPin() {
         esperarTexto("¿Olvidaste tu PIN?")
+        paso("Recuperación de PIN con pregunta de seguridad")
         regla.onNodeWithText("¿Olvidaste tu PIN?").performScrollTo().performClick()
         esperarTexto("Escribe el correo de tu cuenta", sub = true)
         escribir("Correo", "docente.b@mpaz.cl")
@@ -136,14 +147,18 @@ class FlujosEftTest {
 
     @Test fun c_apoderadoYPerfil() {
         ingresar("Apoderado", "Apoderado Demo", "4000")
+        paso("Apoderado: avance de su pupilo (solo lectura)")
         esperarTexto("Bienvenido/a, Apoderado Demo")
         esperarTexto("Búho Verde", sub = true)
+        Thread.sleep(1500)
         captura("09_apoderado_inicio")
 
+        paso("Mi perfil: permisos según el rol (polimorfismo)")
         regla.onNodeWithContentDescription("Mi perfil").performClick()
         esperarTexto("Lo que puedes hacer como Apoderado")
         captura("10_perfil_apoderado")
 
+        paso("Modificar perfil: PUT /api/usuarios/{id}")
         regla.onNode(hasText("🦉") and hasClickAction()).performScrollTo().performClick()
         boton("Guardar cambios").performScrollTo().performClick()
         esperarTexto("Perfil actualizado")
@@ -176,6 +191,7 @@ class FlujosEftTest {
     @Test fun e_diccionarioApiExterna() {
         // Estudiante: lista cerrada de palabras
         ingresar("Estudiante", "Zorro Azul", "1234")
+        paso("API externa: diccionario con Wikipedia")
         regla.onNodeWithContentDescription("Diccionario ilustrado").performClick()
         esperarTexto("Toca una palabra")
         regla.onNode(hasText("🦅 Cóndor") and hasClickAction()).performScrollTo().performClick()
@@ -193,6 +209,7 @@ class FlujosEftTest {
         ingresar("Docente", "Docente Demo 2°A", "2000")
         regla.onNodeWithContentDescription("Diccionario ilustrado").performClick()
         esperarTexto("Toca una palabra")
+        paso("Docente: búsqueda libre en Wikipedia")
         escribir("Buscar una palabra", "Volcán")
         boton("Buscar").performScrollTo().performClick()
         esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)")
