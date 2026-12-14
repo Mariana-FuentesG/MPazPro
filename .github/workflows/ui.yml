@@ -56,8 +56,12 @@ jobs:
             adb shell settings put global hide_error_dialogs 1 || true
             sleep 45
             adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS || true
+            setsid nohup adb shell "screenrecord --bit-rate 6000000 --time-limit 175 /sdcard/v1.mp4; screenrecord --bit-rate 6000000 --time-limit 175 /sdcard/v2.mp4; screenrecord --bit-rate 6000000 --time-limit 175 /sdcard/v3.mp4" > /dev/null 2>&1 < /dev/null &
             ./gradlew connectedDebugAndroidTest -Pandroid.injected.androidTest.leaveApksInstalledAfterRun=true --no-daemon || touch prueba-fallo
-            mkdir -p capturas && adb pull /sdcard/Android/data/cl.duoc.mpazpro/files/capturas/. capturas/ || true
+            adb shell pkill -INT screenrecord || true
+            sleep 5
+            mkdir -p capturas video && adb pull /sdcard/Android/data/cl.duoc.mpazpro/files/capturas/. capturas/ || true
+            for n in 1 2 3; do adb pull /sdcard/v$n.mp4 video/v$n.mp4 || true; done
             adb logcat -d > capturas/logcat.txt || true
 
       - name: Resumen
@@ -74,6 +78,16 @@ jobs:
                   if falla is not None: print("```\n" + (falla.text or "")[:1500] + "\n```")
           PY
           ls capturas || true
+
+      - name: Unir el video del recorrido
+        if: always()
+        run: |
+          cd video 2>/dev/null || exit 0
+          ls -la
+          for f in v1.mp4 v2.mp4 v3.mp4; do [ -s "$f" ] && echo "file '$f'" >> lista.txt; done
+          [ -s lista.txt ] || exit 0
+          ffmpeg -y -f concat -safe 0 -i lista.txt -vf "scale=540:-2" -c:v libx264 -preset veryfast -crf 30 -an ../capturas/recorrido-app.mp4
+          ls -la ../capturas/recorrido-app.mp4
 
       - name: Publicar capturas en la rama evidencia-ui
         if: always()

@@ -34,8 +34,10 @@ class FlujosEftTest {
 
     // ----------------------------------------------------------------- ayudas
 
-    private fun esperar(m: SemanticsMatcher, ms: Long = 30_000) =
+    private fun esperar(m: SemanticsMatcher, ms: Long = 30_000) {
         regla.waitUntil(ms) { regla.onAllNodes(m, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
+        Thread.sleep(400) // pausa corta para que el video del recorrido se pueda seguir
+    }
 
     private fun esperarTexto(t: String, sub: Boolean = false) = esperar(hasText(t, substring = sub))
 
