@@ -175,7 +175,8 @@ class FlujosEftTest {
         esperarTexto("Toca una palabra")
         regla.onNode(hasText("🦅 Cóndor") and hasClickAction()).performScrollTo().performClick()
         esperarTexto("Fuente: Wikipedia en español (licencia CC BY-SA)", sub = false)
-        esperarTexto("Cóndor andino")
+        // El título lo decide Wikipedia (ej. "Vultur gryphus"): basta con que llegue la tarjeta con su fuente
+        esperar(hasContentDescription("Escuchar", substring = true) or hasText("Escuchar", substring = true))
         captura("16_diccionario_estudiante_wikipedia")
         regla.onNodeWithContentDescription("Volver").performClick()
         esperar(hasContentDescription("Mi perfil"))
