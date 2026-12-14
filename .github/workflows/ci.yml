@@ -1,0 +1,65 @@
+# Revisión automática en GitHub (no necesita Android Studio):
+# compila la app, corre las pruebas de la app y de los 2 microservicios,
+# genera la cobertura JaCoCo y los APK. Se ejecuta en cada push o a mano (pestaña Actions → Run workflow).
+name: Revision MPAZ PRO
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  microservicios:
+    name: Microservicios (pruebas)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Pruebas mpaz-api (backend)
+        working-directory: backend
+        run: chmod +x gradlew && ./gradlew test --no-daemon
+      - name: Pruebas ms-usuarios
+        working-directory: ms-usuarios
+        run: chmod +x gradlew && ./gradlew test --no-daemon
+      - name: Guardar reportes de pruebas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-microservicios
+          path: |
+            backend/build/reports/tests/
+            ms-usuarios/build/reports/tests/
+
+  app:
+    name: App Android (compilar, pruebas, cobertura y APK)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Pruebas unitarias + cobertura JaCoCo
+        run: chmod +x gradlew && ./gradlew testDebugUnitTest jacocoTestReport --no-daemon
+      - name: APK debug
+        run: ./gradlew assembleDebug --no-daemon
+      - name: APK release firmado (llave de Mariana)
+        run: ./gradlew assembleRelease -Pfirmante=mariana --no-daemon
+      - name: Guardar reportes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reportes-app
+          path: |
+            app/build/reports/tests/
+            app/build/reports/jacoco/
+      - name: Guardar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: app/build/outputs/apk/**/*.apk

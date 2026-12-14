@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+# Archivo de la base H2 (se crea solo al ejecutar)
+data/

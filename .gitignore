@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/app/release/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# La pauta EP4 pide subir el APK firmado y la llave (.jks) al repositorio:
+# se guardan en entrega/ (APKs) y en la raíz (mpaz-mariana.jks, mpaz-paulina.jks y sus keystore-*.properties).
+# En un proyecto real la llave NUNCA se sube.
+.kotlin/
