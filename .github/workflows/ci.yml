@@ -46,6 +46,23 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Pruebas unitarias + cobertura JaCoCo
         run: chmod +x gradlew && ./gradlew testDebugUnitTest jacocoTestReport --no-daemon
+      - name: Resumen de pruebas y cobertura
+        if: always()
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import glob, xml.etree.ElementTree as E
+          t = f = s = 0
+          for x in glob.glob("app/build/test-results/testDebugUnitTest/*.xml"):
+              r = E.parse(x).getroot()
+              t += int(r.get("tests")); f += int(r.get("failures")) + int(r.get("errors")); s += int(r.get("skipped"))
+          print(f"### Pruebas de la app: {t} ejecutadas, {f} fallidas, {s} omitidas")
+          for x in glob.glob("app/build/reports/jacoco/**/*.xml", recursive=True):
+              r = E.parse(x).getroot()
+              print("### Cobertura JaCoCo")
+              for c in r.findall("counter"):
+                  m, cv = int(c.get("missed")), int(c.get("covered"))
+                  print(f"- {c.get('type')}: {100 * cv / (m + cv):.1f} %")
+          PY
       - name: APK debug
         run: ./gradlew assembleDebug --no-daemon
       - name: APK release firmado (llave de Mariana)
