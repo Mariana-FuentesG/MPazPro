@@ -1,0 +1,19 @@
+--------- beginning of main
+         1797285477.003  6225  6254 I MPAZ_PASO: Pantalla de ingreso: logo propio y 4 roles
+         1797285478.506  6225  6254 I MPAZ_PASO: Registro de usuario
+         1797285483.573  6225  6254 I MPAZ_PASO: Validación por campo: errores en rojo
+         1797285507.338  6225  6254 I MPAZ_PASO: POST /api/usuarios → cuenta creada en ms-usuarios
+         1797285513.904  6225  6254 I MPAZ_PASO: Ingreso como Apoderada Prueba (Apoderado)
+         1797285543.114  6225  6254 I MPAZ_PASO: Recuperación de PIN con pregunta de seguridad
+         1797285559.333  6225  6254 I MPAZ_PASO: Ingreso como Docente Demo 2°B (Docente)
+         1797285577.488  6225  6254 I MPAZ_PASO: Ingreso como Apoderado Demo (Apoderado)
+         1797285583.496  6225  6254 I MPAZ_PASO: Apoderado: avance de su pupilo (solo lectura)
+         1797285586.802  6225  6254 I MPAZ_PASO: Mi perfil: permisos según el rol (polimorfismo)
+         1797285590.263  6225  6254 I MPAZ_PASO: Modificar perfil: PUT /api/usuarios/{id}
+         1797285601.478  6225  6254 I MPAZ_PASO: Ingreso como UTP Demo (Jefatura UTP)
+         1797285613.910  6225  6254 I MPAZ_PASO: Ingreso como Docente Demo 2°A (Docente)
+         1797285622.710  6225  6254 I MPAZ_PASO: Ingreso como Zorro Azul (Estudiante)
+         1797285635.992  6225  6254 I MPAZ_PASO: Ingreso como Zorro Azul (Estudiante)
+         1797285642.362  6225  6254 I MPAZ_PASO: API externa: diccionario con Wikipedia
+         1797285654.422  6225  6254 I MPAZ_PASO: Ingreso como Docente Demo 2°A (Docente)
+         1797285663.165  6225  6254 I MPAZ_PASO: Docente: búsqueda libre en Wikipedia

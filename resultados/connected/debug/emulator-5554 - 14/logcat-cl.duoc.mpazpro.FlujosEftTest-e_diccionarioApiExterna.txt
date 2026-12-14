@@ -1,0 +1,724 @@
+12-14 22:00:33.557  6225  6254 I TestRunner: started: e_diccionarioApiExterna(cl.duoc.mpazpro.FlujosEftTest)
+12-14 22:00:33.569   335  7959 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-14 22:00:33.570   335  7959 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742df428f730
+12-14 22:00:33.570  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:33.588  5807  6607 W .gms.persistent: Long monitor contention with owner highpool[9] (7238) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long) for 109ms
+12-14 22:00:33.605  6225  6254 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@e8e647e]
+12-14 22:00:33.638  6225  6254 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 22:00:33.665   335  7958 I resolv  : res_nsend: used send_dg 256 terrno: 0
+12-14 22:00:33.696  3582  3606 I OpenGLRenderer: Davey! duration=880ms; Flags=0, FrameTimelineVsyncId=37944, IntendedVsync=302727739952, Vsync=303527739872, InputEventId=0, HandleInputStart=303536769523, AnimationStart=303536770274, PerformTraversalsStart=303537194742, DrawStart=303537229553, FrameDeadline=303227734383, FrameInterval=303536419905, FrameStartTime=16666665, SyncQueued=303537400246, SyncStart=303537554003, IssueDrawCommandsStart=303537647261, SwapBuffers=303541990598, FrameCompleted=303608545118, DequeueBufferDuration=3425, QueueBufferDuration=276519, GpuCompleted=303608545118, SwapBuffersCompleted=303596414799, DisplayPresentTime=0, CommandSubmissionCompleted=303541990598,
+12-14 22:00:33.704  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.791  6836  6836 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@449f91d
+12-14 22:00:33.805   522   829 W InputManager-JNI: Input channel object '9535644 cl.duoc.mpazpro.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-14 22:00:33.821  1665  2293 I A       : GMSCore Auth returned 0 accounts.
+12-14 22:00:33.821  1665  2293 I A       : GoogleOwnersProvider returned 0 accounts.
+12-14 22:00:33.835  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.839  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.848  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.856  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.856  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.856  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.857  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.875  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:33.907   840   885 D SplashScreenView: Build android.window.SplashScreenView{ee36bf6 V.E...... ......ID 0,0-0,0}
+12-14 22:00:33.907   840   885 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 22:00:33.907   840   885 D SplashScreenView: Branding: view: android.view.View{7fe1bf7 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 22:00:33.920  3582  3635 D EGL_emulation: app_time_stats: avg=251.04ms min=111.30ms max=558.62ms count=6
+12-14 22:00:33.948  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.004   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 22:00:34.057  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.116  1003  7957 D TrafficStats: tagSocket(108) with statsTag=0xffffff81, statsUid=-1
+12-14 22:00:34.138  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.159  1003  7957 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+12-14 22:00:34.184   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 162/164 (recycle/alloc) - 5/164 (fetch/transfer)
+12-14 22:00:34.220  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: PRE_ON_CREATE
+12-14 22:00:34.221  6225  6225 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-14 22:00:34.231  1650  1650 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+12-14 22:00:34.245  1650  2236 E HwDetectorWithState: a: 3
+12-14 22:00:34.305  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.306  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.306  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.307  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.307  1003  7956 D NetworkMonitor/100: PROBE_DNS www.google.com 785ms OK 142.251.153.119,142.251.151.119,142.251.157.119,142.251.154.119,142.251.156.119,142.251.155.119,142.251.152.119,142.251.150.119,2001:4860:4829:7700::,2001:4860:4826:7700::,2001:4860:482d:7700::,2001:4860:482a:7700::,2001:4860:4827:7700::,2001:4860:4828:7700::,2001:4860:482c:7700::,2001:4860:482b:7700::
+12-14 22:00:34.414   335  7964 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-14 22:00:34.414   335  7963 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-14 22:00:34.419   335  7962 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+12-14 22:00:34.421  1665  2292 W A       : GetSuggestions failed
+12-14 22:00:34.421  1665  2292 W A       : com.google.common.util.concurrent.dv: Timed out: h@70f88a9[status=PENDING, setFuture=[h@8f6de2e[status=PENDING, setFuture=[h@e62cdcf[status=PENDING, info=[inputFuture=[h@7e0e35c[status=PENDING, info=[inputFuture=[kotlinx.coroutines.d.b@52f0665[status=PENDING, delegate=[SettableFuture@16af3a[status=PENDING]]]], function=[propagating=[com.google.android.apps.search.googleapp.search.suggest.sources.a.aj@3e877eb]]]]], function=[propagating=[com.google.android.apps.search.googleapp.search.suggest.sources.a.be@946d948]]]]]]]]
+12-14 22:00:34.422   335  7966 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 22:00:34.422   335  7966 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742d94293150
+12-14 22:00:34.422   335  7966 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-14 22:00:34.422   335  7967 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 22:00:34.422   335  7967 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742df428f730
+12-14 22:00:34.422   335  7967 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+12-14 22:00:34.423  1003  7956 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-14 22:00:34.428   335  7962 I resolv  : res_nsend: used send_dg 75 terrno: 0
+12-14 22:00:34.429   335  7964 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-14 22:00:34.429  1003  1003 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: UNKNOWN
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at S2.d.a(Unknown Source:68)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at io.grpc.internal.p.b(Unknown Source:32)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at io.grpc.internal.p.a(Unknown Source:14)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at io.grpc.internal.C.run(Unknown Source:6)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at io.grpc.internal.y2.run(Unknown Source:18)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 22:00:34.439  3582  7949 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 22:00:34.470  1003  1003 D TrafficStats: tagSocket(68) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:34.471  1003  7957 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 354ms OK 142.251.150.120,2001:4860:4826:7800::
+12-14 22:00:34.484  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: CREATED
+12-14 22:00:34.484  6225  6225 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.mpazpro.MainActivity@adfa0e2
+12-14 22:00:34.486  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: STARTED
+12-14 22:00:34.486  6225  6225 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.mpazpro.MainActivity@adfa0e2
+12-14 22:00:34.487  3582  3582 D SearchTargetUtil:  query= size=0
+12-14 22:00:34.499  1003  7956 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=187ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Mon, 14 Dec 2026 22:00:34 GMT], X-Android-Received-Millis=[1797285634498], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797285634494]}
+12-14 22:00:34.500  1003  7954 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=980ms
+12-14 22:00:34.503   522   766 D ConnectivityService: [100 WIFI] validation passed
+12-14 22:00:34.522  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: RESUMED
+12-14 22:00:34.522  6225  6225 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.mpazpro.MainActivity@adfa0e2
+12-14 22:00:34.544   335  7968 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-14 22:00:34.620   840   899 D EGL_emulation: app_time_stats: avg=6560.67ms min=2.00ms max=13119.35ms count=2
+12-14 22:00:34.633   335  7970 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 22:00:34.636   335  7970 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742d442966d0
+12-14 22:00:34.637   335  7970 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-14 22:00:34.637   335  7969 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 22:00:34.637   335  7969 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742d44296dd0
+12-14 22:00:34.637   335  7969 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-14 22:00:34.642  1003  7957 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+12-14 22:00:34.693  6225  6225 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-14 22:00:34.774  1003  7957 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=303ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Mon, 14 Dec 2026 22:00:34 GMT], X-Android-Received-Millis=[1797285634773], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797285634658]}
+12-14 22:00:34.776  1665  2347 W A       : [Download] response code: 400
+12-14 22:00:35.111   522  3406 W system_server: Long monitor contention with owner binder:522_6 (828) at android.window.TaskSnapshot com.android.server.wm.ActivityTaskManagerService.takeTaskSnapshot(int, boolean)(ActivityTaskManagerService.java:3820) waiters=0 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 214ms
+12-14 22:00:35.221  1003  1010 I rkstack.process: Background concurrent copying GC freed 34073(2383KB) AllocSpace objects, 24(480KB) LOS objects, 49% free, 3075KB/6150KB, paused 23us,11us total 1.118s
+12-14 22:00:35.295  3582  3602 I s.nexuslauncher: NativeAlloc concurrent copying GC freed 26221(1254KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5351KB/10MB, paused 32us,13us total 175.217ms
+12-14 22:00:35.302  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.307  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.307  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.307  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.307  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.308  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.308  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.308  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.308  3582  3604 W System  : A resource failed to call release.
+12-14 22:00:35.483   522   533 I system_server: NativeAlloc concurrent copying GC freed 822380(22MB) AllocSpace objects, 7(180KB) LOS objects, 47% free, 26MB/50MB, paused 74us,63us total 3.129s
+12-14 22:00:35.538   840   899 D EGL_emulation: app_time_stats: avg=687.89ms min=64.27ms max=2434.09ms count=4
+12-14 22:00:35.761   840   899 D EGL_emulation: app_time_stats: avg=108.50ms min=9.95ms max=345.15ms count=9
+12-14 22:00:35.921  6225  6225 I Choreographer: Skipped 60 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:35.973  6225  6238 I OpenGLRenderer: Davey! duration=1468ms; Flags=1, FrameTimelineVsyncId=38334, IntendedVsync=304527734331, Vsync=304744400989, InputEventId=0, HandleInputStart=304745525616, AnimationStart=304745529422, PerformTraversalsStart=304745531786, DrawStart=305897203771, FrameDeadline=304544400997, FrameInterval=304745419529, FrameStartTime=16666666, SyncQueued=305952337258, SyncStart=305956444104, IssueDrawCommandsStart=305956537623, SwapBuffers=305965014135, FrameCompleted=306000311892, DequeueBufferDuration=4116, QueueBufferDuration=291992, GpuCompleted=306000249720, SwapBuffersCompleted=306000311892, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=305965014135,
+12-14 22:00:35.979   522   541 W ziparchive: Unable to open '/data/app/~~mDAIZy-enDBJVNLkcaTp7g==/cl.duoc.mpazpro-jRGqkN8_JpN_rMxdxrmA8A==/base.dm': No such file or directory
+12-14 22:00:35.987  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-14 22:00:35.988  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-14 22:00:35.989  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-14 22:00:35.991  6225  6254 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-14 22:00:35.992  6225  6254 I MPAZ_PASO: Ingreso como Zorro Azul (Estudiante)
+12-14 22:00:36.090  3582  3639 I ImeTracker: com.google.android.apps.nexuslauncher:e66fea84: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-14 22:00:36.095  3582  3683 D OneSearchSuggestProvider: Shut down the binder channel
+12-14 22:00:36.096  3582  3607 I IPCThreadState: oneway function results for code 2 on binder at 0x743384e252f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-14 22:00:36.133   522   541 I ActivityTaskManager: Displayed cl.duoc.mpazpro/.MainActivity for user 0: +2s166ms
+12-14 22:00:36.137   522  2460 I ImeTracker: com.google.android.apps.nexuslauncher:e66fea84: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 22:00:36.147   522  1099 I ImeTracker: cl.duoc.mpazpro:ccae81a0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-14 22:00:36.148   522  1099 I ImeTracker: cl.duoc.mpazpro:ccae81a0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 22:00:36.149  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-14 22:00:36.216  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-14 22:00:36.216  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=0 fieldName=null extras=null}, false)
+12-14 22:00:36.216  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:00:36.292  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:36.626  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@cl.duoc.mpazpro>
+12-14 22:00:36.677   840   884 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@1d25182
+12-14 22:00:36.704   840   899 D EGL_emulation: app_time_stats: avg=222.64ms min=41.77ms max=612.89ms count=5
+12-14 22:00:36.738   522   828 W InputManager-JNI: Input channel object 'efa3a46 Splash Screen cl.duoc.mpazpro (client)' was disposed without first being removed with the input manager!
+12-14 22:00:36.981  5905  7918 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+12-14 22:00:37.032   840   899 D EGL_emulation: app_time_stats: avg=151.42ms min=26.60ms max=372.49ms count=8
+12-14 22:00:37.278  6225  6267 D EGL_emulation: app_time_stats: avg=217.46ms min=48.77ms max=742.02ms count=6
+12-14 22:00:37.706   840   899 D EGL_emulation: app_time_stats: avg=135.47ms min=28.83ms max=212.76ms count=6
+12-14 22:00:38.120   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 22:00:38.336  6225  6267 D EGL_emulation: app_time_stats: avg=54.94ms min=18.16ms max=131.32ms count=16
+12-14 22:00:38.337   134   134 I lowmemorykiller: lmkd data connection established
+12-14 22:00:38.424   134   134 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-14 22:00:38.424   134   134 I lowmemorykiller: Properties reinitilized
+12-14 22:00:38.425  7987  7987 I lowmemorykiller: lmkd updated properties successfully
+12-14 22:00:38.425   134   134 I lowmemorykiller: lmkd data connection dropped
+12-14 22:00:38.425   134   134 I lowmemorykiller: closing lmkd data connection
+12-14 22:00:38.656  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-14 22:00:38.657  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-14 22:00:38.658  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+12-14 22:00:38.658  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:00:38.672  6225  6225 I ImeTracker: cl.duoc.mpazpro:aa09f344: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:38.672  6225  6225 D InsetsController: show(ime(), fromIme=false)
+12-14 22:00:38.673  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:38.674  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:38.675  1576  1576 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3d826a2, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-14 22:00:38.675  1576  1576 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3d826a2, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-14 22:00:38.680  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-14 22:00:38.680  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:00:38.708  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:38.718  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:00:38.719  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+12-14 22:00:38.720  1576  1639 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:38.750  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:38.751  1576  1576 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-14 22:00:39.123  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@cl.duoc.mpazpro>
+12-14 22:00:39.234  6225  6225 I ImeTracker: cl.duoc.mpazpro:6f334b0a: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-14 22:00:39.235  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-14 22:00:39.238  6225  6225 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: InputConnectionWrapper.waitForInputConnectionFutureInternal():1530 Failed to get the input connection call's result.
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: java.util.concurrent.TimeoutException: Waited 500 milliseconds (plus 5 milliseconds, 854830 nanoseconds delay) for muo@9b438e5[status=PENDING, info=[task=[running=[RUNNING ON ICWrapper-1], huw@1302fba]]]
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at mrp.get(PG:46)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at hvf.h(PG:1)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at hvf.w(PG:5)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at pgk.n(PG:6)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at hvo.z(PG:1)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at hvo.m(PG:1)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at hvf.r(PG:2)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at btv.q(PG:113)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at dfg.onStartInputView(PG:30)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.startViews(InputMethodService.java:2965)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService.showWindow(InputMethodService.java:2873)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.showSoftInput(InputMethodService.java:973)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at dff.showSoftInput(PG:2)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.inputmethodservice.InputMethodService$InputMethodImpl.showSoftInputWithToken(InputMethodService.java:940)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.inputmethodservice.IInputMethodWrapper.executeMessage(IInputMethodWrapper.java:228)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at com.android.internal.os.HandlerCaller$MyHandler.handleMessage(HandlerCaller.java:44)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.os.Looper.loop(Looper.java:294)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at java.lang.reflect.Method.invoke(Native Method)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-14 22:00:39.260  1576  1576 E InputConnectionWrapper: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-14 22:00:39.267  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 516 ms
+12-14 22:00:39.294  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-14 22:00:39.299  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:00:39.300  1576  1576 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@8d3fc2d, hzo@e64562, null],
+12-14 22:00:39.301  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = HIDE
+12-14 22:00:39.301  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:00:39.302  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-14 22:00:39.302  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:00:39.302  1576  1576 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@8d3fc2d, hzo@e64562, null],
+12-14 22:00:39.302  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-14 22:00:39.302  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:00:39.302  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:39.303  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:39.303  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-14 22:00:39.303  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:00:39.304  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:00:39.305  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:00:39.306  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:00:39.306  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-14 22:00:39.308  1576  1576 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():79 Current Mic status = {MicIconHidden-SettingOff,MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-14 22:00:39.309  1576  1576 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-14 22:00:39.314  1576  1576 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:39.342  6225  6267 D EGL_emulation: app_time_stats: avg=50.80ms min=22.95ms max=83.41ms count=16
+12-14 22:00:39.463  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:00:39.469  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.469  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.495  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.594  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.594  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.600  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:39.605  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 149 ms
+12-14 22:00:39.608  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:00:39.608  6225  6225 I ImeTracker: cl.duoc.mpazpro:6f334b0a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:00:39.705   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 180/182 (recycle/alloc) - 5/182 (fetch/transfer)
+12-14 22:00:39.929  6225  6225 I ImeTracker: cl.duoc.mpazpro:aa09f344: onShown
+12-14 22:00:40.006   522   522 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-14 22:00:40.069  1649  1649 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-14 22:00:40.069  1649  2713 I AiAiAutofill: Disconnected AiAiAugmentedAutofillService.
+12-14 22:00:40.136  1649  2713 I AiAiAutofill: Connected AiAiAugmentedAutofillService.
+12-14 22:00:40.239  6225  6263 I okhttp.OkHttpClient: --> POST http://10.0.2.2:9091/api/auth/login (30-byte body)
+12-14 22:00:40.264  6225  6263 I okhttp.OkHttpClient: <-- 200 http://10.0.2.2:9091/api/auth/login (25ms, unknown-length body)
+12-14 22:00:40.380  6225  6267 D EGL_emulation: app_time_stats: avg=95.30ms min=31.49ms max=152.13ms count=10
+12-14 22:00:40.637  1665  2293 I BistoDBWrapper: Close DB
+12-14 22:00:41.430  6225  6267 D EGL_emulation: app_time_stats: avg=66.26ms min=32.79ms max=120.17ms count=12
+12-14 22:00:41.463  6225  6225 I Choreographer: Skipped 58 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:41.470  6225  6225 I ImeTracker: cl.duoc.mpazpro:daf63c5c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:41.475  6225  6225 I ImeTracker: cl.duoc.mpazpro:5d3ef9e7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:41.482  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+12-14 22:00:41.483  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:00:41.613  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=0 fieldName=null extras=null}, true)
+12-14 22:00:41.613  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:00:41.648  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:41.649  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:00:41.697  1576  1576 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@d759899, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-14 22:00:41.698  1576  1576 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@9ee680c, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-14 22:00:41.839  6225  6225 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@257024344 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@f87f4e9
+12-14 22:00:41.843  6225  6225 I ImeTracker: cl.duoc.mpazpro:5d3ef9e7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:00:41.984   840   899 D EGL_emulation: app_time_stats: avg=2472.40ms min=52.81ms max=4891.99ms count=2
+12-14 22:00:42.223  6225  6225 I ImeTracker: cl.duoc.mpazpro:c2d63893: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:42.226   522  2460 I ImeTracker: cl.duoc.mpazpro:c2d63893: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 22:00:42.228  6225  6225 I ImeTracker: cl.duoc.mpazpro:daf63c5c: onHidden
+12-14 22:00:42.362  6225  6254 I MPAZ_PASO: API externa: diccionario con Wikipedia
+12-14 22:00:42.503  5807  5813 I .gms.persistent: Background concurrent copying GC freed 328820(13MB) AllocSpace objects, 8(228KB) LOS objects, 49% free, 13MB/26MB, paused 38us,20us total 240.623ms
+12-14 22:00:42.842   522   522 I ResourceTimer: GetResourceValue count=10617 pvalues=1000,6000,9000,22000
+12-14 22:00:42.842   522   522 I ResourceTimer: RetrieveAttributes count=17141 pvalues=1000,1000,4000,14000
+12-14 22:00:42.868  6225  6232 I cl.duoc.mpazpro: Background young concurrent copying GC freed 191309(7376KB) AllocSpace objects, 2(48KB) LOS objects, 37% free, 11MB/18MB, paused 29us,49us total 348.146ms
+12-14 22:00:42.914  6225  6225 I Choreographer: Skipped 31 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:43.027   840   899 D EGL_emulation: app_time_stats: avg=36.52ms min=3.42ms max=81.21ms count=21
+12-14 22:00:43.048  6225  6267 D EGL_emulation: app_time_stats: avg=120.36ms min=20.12ms max=743.24ms count=12
+12-14 22:00:43.087  6225  6234 W System  : A resource failed to call release.
+12-14 22:00:43.178  6225  6225 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-14 22:00:43.178  6225  6225 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-14 22:00:43.800  6225  6225 I Choreographer: Skipped 36 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:44.136  6225  6267 D EGL_emulation: app_time_stats: avg=152.70ms min=69.73ms max=224.50ms count=7
+12-14 22:00:44.160  6225  7972 I OpenGLRenderer: Davey! duration=888ms; Flags=0, FrameTimelineVsyncId=40204, IntendedVsync=313277733981, Vsync=313877733957, InputEventId=0, HandleInputStart=313927164312, AnimationStart=313927167827, PerformTraversalsStart=313927208778, DrawStart=313927370547, FrameDeadline=314144400613, FrameInterval=313890076667, FrameStartTime=16666666, SyncQueued=314051130745, SyncStart=314113423259, IssueDrawCommandsStart=314143189392, SwapBuffers=314214172299, FrameCompleted=314228863997, DequeueBufferDuration=8062, QueueBufferDuration=2787774, GpuCompleted=314228863997, SwapBuffersCompleted=314227275101, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=314214172299,
+12-14 22:00:44.342  3582  3582 I ActivityThread: Schedule relaunch activity: com.google.android.apps.nexuslauncher.NexusLauncherActivity
+12-14 22:00:44.346  3582  3582 D b/254119092: clearActivity
+12-14 22:00:44.346  3582  3582 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-14 22:00:44.351  3582  3582 D AutofillManager: view is not autofillable - activity denied for autofill
+12-14 22:00:44.352   522  2373 W InputManager-JNI: Input channel object '2be82cf com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-14 22:00:44.383  3582  3582 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-14 22:00:44.383  3582  3582 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-14 22:00:44.450  3582  3639 I AiAiSuggestUi: Connecting to system intelligence module.
+12-14 22:00:44.453  3582  7449 I AiAiSuggestUi: Successfully connected to system intelligence:
+12-14 22:00:44.463  3582  3582 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-14 22:00:44.465  3582  3582 D DeviceSearchAlg: search timeout = %d200
+12-14 22:00:44.466  3582  3582 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 22:00:44.467  3582  3582 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-14 22:00:44.469  3582  3582 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-14 22:00:44.478  1649  1649 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[mParcelledData.dataSize=684]] sessionId=[com.google.android.apps.nexuslauncher:01ac1264-7ff7-4541-bcb7-66961a71e7ca,0]
+12-14 22:00:44.479  3582  3639 D SearchTargetUtil:  query= size=1
+12-14 22:00:44.479  3582  3639 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{icon_container_enabled=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,key_ipc_start=314569,hide_subtitle=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-14 22:00:44.485  3582  3582 I ContentCaptureHelper: Setting logging level to DEBUG
+12-14 22:00:44.485  3582  3582 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-14 22:00:44.485  3582  3582 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-14 22:00:44.503  6225  6225 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-14 22:00:44.542  6225  6263 I okhttp.OkHttpClient: --> GET https://es.wikipedia.org/api/rest_v1/page/summary/C%C3%B3ndor_andino
+12-14 22:00:44.545   335  8022 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-14 22:00:44.546   335  8023 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 22:00:44.580   335  8024 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 22:00:44.615   335  8023 I resolv  : res_nsend: used send_dg 91 terrno: 0
+12-14 22:00:44.615   335  8023 I resolv  : doQuery: rcode=0, ancount=2, return value=91
+12-14 22:00:44.618   335  8024 I resolv  : res_nsend: used send_dg 79 terrno: 0
+12-14 22:00:44.619   335  8024 I resolv  : doQuery: rcode=0, ancount=2, return value=79
+12-14 22:00:44.620  6225  6263 D TrafficStats: tagSocket(112) with statsTag=0xffffffff, statsUid=-1
+12-14 22:00:44.686  3582  3582 D MainContentCaptureSession: Destroying session (ctx=com.google.android.apps.nexuslauncher.NexusLauncherActivity@94c3766, id=-1531219457) with 0 event(s) for act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=2 (ACTIVE), disabled=false]
+12-14 22:00:44.804  1665  1665 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@941a517
+12-14 22:00:44.809   522  2373 W InputManager-JNI: Input channel object '811a8e9 Acetone (client)' was disposed without first being removed with the input manager!
+12-14 22:00:44.885  3582  3582 D AutofillManager: view is not autofillable - activity denied for autofill
+12-14 22:00:44.950  3582  3582 D TISBindHelper: TIS service connected
+12-14 22:00:44.951  3582  3582 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@15466f7
+12-14 22:00:44.951  3582  3582 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-14 22:00:44.951  3582  3582 D MainContentCaptureSession: handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-14 22:00:44.978  3582  3639 I ImeTracker: com.google.android.apps.nexuslauncher:821e63a2: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-14 22:00:44.978  3582  3639 I ImeTracker: com.google.android.apps.nexuslauncher:821e63a2: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-14 22:00:45.055   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 203/205 (recycle/alloc) - 6/204 (fetch/transfer)
+12-14 22:00:45.148  6225  6267 D EGL_emulation: app_time_stats: avg=90.52ms min=15.83ms max=472.16ms count=10
+12-14 22:00:45.379   840   840 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-14 22:00:45.388  1649  3034 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-14 22:00:45.389  1649  1942 I AiAiEcho: Predicting[0]:
+12-14 22:00:45.390  1649  1942 I AiAiEcho: EchoTargets:
+12-14 22:00:45.390  1649  1942 I AiAiEcho: Filtered by AiAi flag check:
+12-14 22:00:45.392  1649  1942 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-14 22:00:45.392  1649  1942 I AiAiEcho: Predicting[0]:
+12-14 22:00:45.395  1649  1942 I AiAiEcho: EchoTargets:
+12-14 22:00:45.395  1649  1942 I AiAiEcho: Filtered by AiAi flag check:
+12-14 22:00:45.396  1649  1942 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-14 22:00:45.446  1649  1942 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 22:00:45.448   840   840 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 22:00:45.451  1649  1942 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 22:00:45.625  5807  7917 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-14 22:00:45.739  6225  6263 I okhttp.OkHttpClient: <-- 200 https://es.wikipedia.org/api/rest_v1/page/summary/C%C3%B3ndor_andino (1196ms, unknown-length body)
+12-14 22:00:45.789   522   766 D ConnectivityService: NetReassign [no changes] [c 1] [a 0] [i 1]
+12-14 22:00:45.879  6225  6263 I okhttp.OkHttpClient: --> GET https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+12-14 22:00:45.884   335  8042 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-14 22:00:45.886   335  8044 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 22:00:45.901   335  8043 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 22:00:45.920   335  8044 I resolv  : res_nsend: used send_dg 72 terrno: 0
+12-14 22:00:45.920   335  8044 I resolv  : doQuery: rcode=0, ancount=2, return value=72
+12-14 22:00:45.926   335  8043 I resolv  : res_nsend: used send_dg 84 terrno: 0
+12-14 22:00:45.926   335  8043 I resolv  : doQuery: rcode=0, ancount=2, return value=84
+12-14 22:00:45.982  6225  6263 I okhttp.OkHttpClient: <-- 200 https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail (99ms, 39459-byte body)
+12-14 22:00:46.018  6225  8047 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 22:00:46.245  6225  6267 D EGL_emulation: app_time_stats: avg=90.15ms min=12.50ms max=287.19ms count=11
+12-14 22:00:46.505   522   522 D BluetoothDeviceConfigChangeTracker: shouldRestartWhenPropertiesUpdated: INIT_gd_hal_snoop_logger_filtering='true',scan_timeout_millis='300000',location_denylist_name='',audio_policy_hf_enabled='true',INIT_gd_hal_snoop_logger_socket='true',location_denylist_advertising_data='⊈0016AAFE40/00FFFFFFF0,⊆0016AAFE/00FFFFFF,⊆00FF4C0002/00FFFFFFFF',le_audio_enabled_by_default='false',location_denylist_mac='',audio_policy_ag_enabled='true'
+12-14 22:00:46.520   522   522 D BluetoothDeviceConfigListener: All properties unchanged, skipping restart
+12-14 22:00:46.557   522   522 E DeviceConfig: Parsing int failed for location_mode
+12-14 22:00:48.037   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 22:00:50.334  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@cl.duoc.mpazpro>
+12-14 22:00:50.931  6225  6267 D EGL_emulation: app_time_stats: avg=1167.12ms min=47.06ms max=4137.83ms count=4
+12-14 22:00:51.007   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 228/230 (recycle/alloc) - 6/229 (fetch/transfer)
+12-14 22:00:51.884  6225  6225 I Choreographer: Skipped 57 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:52.007  6225  6267 D EGL_emulation: app_time_stats: avg=54.29ms min=28.28ms max=88.93ms count=16
+12-14 22:00:52.037  6225  6306 I OpenGLRenderer: Davey! duration=1064ms; Flags=0, FrameTimelineVsyncId=42651, IntendedVsync=321011067005, Vsync=321961066967, InputEventId=0, HandleInputStart=321983856676, AnimationStart=321983861433, PerformTraversalsStart=321983913059, DrawStart=321984118343, FrameDeadline=322044400297, FrameInterval=321974066190, FrameStartTime=16666666, SyncQueued=322001373043, SyncStart=322037805519, IssueDrawCommandsStart=322037984184, SwapBuffers=322065542189, FrameCompleted=322111767074, DequeueBufferDuration=4136, QueueBufferDuration=120068, GpuCompleted=322111767074, SwapBuffersCompleted=322097812893, DisplayPresentTime=0, CommandSubmissionCompleted=322065542189,
+12-14 22:00:53.099  6225  6267 D EGL_emulation: app_time_stats: avg=104.56ms min=42.63ms max=490.17ms count=9
+12-14 22:00:53.897  6225  6225 I Choreographer: Skipped 84 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:53.948  6225  6232 I cl.duoc.mpazpro: Background young concurrent copying GC freed 126970(4757KB) AllocSpace objects, 3(64KB) LOS objects, 24% free, 14MB/18MB, paused 40us,15us total 626.916ms
+12-14 22:00:53.996  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@cl.duoc.mpazpro>
+12-14 22:00:54.071  6225  7972 I OpenGLRenderer: Davey! duration=1482ms; Flags=0, FrameTimelineVsyncId=42991, IntendedVsync=322577733609, Vsync=323977733553, InputEventId=0, HandleInputStart=323988434375, AnimationStart=323988438271, PerformTraversalsStart=323988625107, DrawStart=323989641741, FrameDeadline=324011066885, FrameInterval=323987124627, FrameStartTime=16666666, SyncQueued=324020666566, SyncStart=324085717661, IssueDrawCommandsStart=324088288876, SwapBuffers=324115727925, FrameCompleted=324125739077, DequeueBufferDuration=4227, QueueBufferDuration=268737, GpuCompleted=324125680291, SwapBuffersCompleted=324125739077, DisplayPresentTime=0, CommandSubmissionCompleted=324115727925,
+12-14 22:00:54.422  6225  6254 I MPAZ_PASO: Ingreso como Docente Demo 2°A (Docente)
+12-14 22:00:54.849  6225  6267 D EGL_emulation: app_time_stats: avg=122.94ms min=34.31ms max=813.65ms count=13
+12-14 22:00:55.520  2990  4075 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.522  2990  2990 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCompleted:118 discarding deferred status [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.524  2990  2990 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.prepareStop:371 no more tasks, stopping service if no task are added in 5000 millis [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.525  2990  2990 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_AUTO_RETRY_ACTIVATION
+12-14 22:00:55.525  2990  2990 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:68 task received [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.564  2990  2990 I DialerTaskReceiver: com.android.voicemail.impl.scheduling.TaskReceiver.onReceive:73 TaskExecutor already running [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.564  2990  2990 I DialerTasks: com.android.voicemail.impl.scheduling.Tasks.createTask:59 Task.createTask create task:com.android.voicemail.impl.ActivationTask [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.565  2990  2990 I DialerRetryPolicy: com.android.voicemail.impl.scheduling.RetryPolicy.onCreate:81 retry #4 for com.android.voicemail.impl.ActivationTask@82a5072 queued, executing in 5000 [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.575  2990  2990 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.addTask:299 com.android.voicemail.impl.ActivationTask@82a5072 added [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.575  2990  2990 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.runNextTask:345 minimal wait time:4990 [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.575  2990  2990 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor.sleep:355 sleep for 4990 millis [CONTEXT enable_persistent_logger=true ]
+12-14 22:00:55.891  6225  6267 D EGL_emulation: app_time_stats: avg=43.01ms min=22.99ms max=70.50ms count=17
+12-14 22:00:56.106   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 268/270 (recycle/alloc) - 6/270 (fetch/transfer)
+12-14 22:00:56.606  6225  6225 I ImeTracker: cl.duoc.mpazpro:2e07a834: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:56.610  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-14 22:00:56.611  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:00:56.611  6225  6225 D InsetsController: show(ime(), fromIme=false)
+12-14 22:00:56.620  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:00:56.630  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:56.630  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:00:56.631  1576  1576 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3d826a2, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-14 22:00:56.631  1576  1576 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3d826a2, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-14 22:00:56.739  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+12-14 22:00:56.740  1576  1639 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:56.756  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:00:56.758  1576  1576 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-14 22:00:56.928  6225  6267 D EGL_emulation: app_time_stats: avg=55.52ms min=30.12ms max=83.93ms count=15
+12-14 22:00:57.174  6225  6225 I ImeTracker: cl.duoc.mpazpro:ed7195a9: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-14 22:00:57.175  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-14 22:00:57.252  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 493 ms
+12-14 22:00:57.254  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-14 22:00:57.262  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:00:57.262  1576  1576 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@8d3fc2d, hzo@e64562, null],
+12-14 22:00:57.262  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = HIDE
+12-14 22:00:57.262  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:00:57.262  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-14 22:00:57.262  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:00:57.263  1576  1576 W Keyboard: Keyboard.getKeyboardViewHelper():619 null helper is returned: keyboardDef=iia{className=.latin.keyboard.LatinNumberKeyboard, id=#0x7f0b063f, initialStates=0, keyboardViewDefs=[iit{direction=LOCALE, id=#0x7f0b0132, isScalable=false, layoutId=#0x7f0e0403, type=HEADER, touchable=true}, iit{direction=null, id=#0x7f0b0132, isScalable=true, layoutId=#0x7f0e0450, type=BODY, touchable=true}], keyTextSizeRatio=1.0, persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e04dd, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[hzo@8d3fc2d, hzo@e64562, null],
+12-14 22:00:57.263  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-14 22:00:57.263  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:00:57.263  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:57.263  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:00:57.263  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-14 22:00:57.263  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:00:57.263  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:00:57.263  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:00:57.264  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:00:57.264  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-14 22:00:57.265  1576  1576 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():79 Current Mic status = {MicIconHidden-SettingOff,MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-14 22:00:57.265  1576  1576 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-14 22:00:57.268  1576  1576 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+12-14 22:00:57.561  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:00:57.601  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:00:57.628  6225  6225 I ImeTracker: cl.duoc.mpazpro:ed7195a9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:00:57.797  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.797  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.904  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.907  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.908  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.989  6225  6267 D EGL_emulation: app_time_stats: avg=58.83ms min=29.75ms max=97.88ms count=14
+12-14 22:00:57.992  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:00:57.993   840   899 D EGL_emulation: app_time_stats: avg=864.27ms min=9.29ms max=13937.24ms count=17
+12-14 22:00:58.068   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 22:00:58.076  6225  6225 I ImeTracker: cl.duoc.mpazpro:2e07a834: onShown
+12-14 22:00:58.257  6225  6263 I okhttp.OkHttpClient: --> POST http://10.0.2.2:9091/api/auth/login (30-byte body)
+12-14 22:00:58.368  6225  6263 I okhttp.OkHttpClient: <-- 200 http://10.0.2.2:9091/api/auth/login (111ms, unknown-length body)
+12-14 22:00:59.006  6225  6267 D EGL_emulation: app_time_stats: avg=91.56ms min=41.36ms max=172.67ms count=7
+12-14 22:00:59.007   840   899 D EGL_emulation: app_time_stats: avg=111.87ms min=63.68ms max=281.43ms count=8
+12-14 22:00:59.993  6225  6225 I Choreographer: Skipped 63 frames!  The application may be doing too much work on its main thread.
+12-14 22:01:00.024  6225  6225 I ImeTracker: cl.duoc.mpazpro:942e332d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:00.037  6225  6225 I ImeTracker: cl.duoc.mpazpro:4a999f4e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:00.048  1649  1942 I AiAiEcho: Predicting[0]:
+12-14 22:01:00.049  1649  1942 I AiAiEcho: EchoTargets:
+12-14 22:01:00.049  1649  1942 I AiAiEcho: Filtered by AiAi flag check:
+12-14 22:01:00.053  1649  1942 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-14 22:01:00.054  1649  1942 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 22:01:00.059  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+12-14 22:01:00.060  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:01:00.075  6225  6267 D EGL_emulation: app_time_stats: avg=148.87ms min=44.53ms max=272.85ms count=6
+12-14 22:01:00.085  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=0 fieldName=null extras=null}, true)
+12-14 22:01:00.085  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:01:00.118  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:00.118  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:01:00.122  1576  1576 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@eff9028, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-14 22:01:00.126  1576  1576 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@31a7427, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-14 22:01:00.180   840   899 D EGL_emulation: app_time_stats: avg=22418.24ms min=22418.24ms max=22418.24ms count=1
+12-14 22:01:00.184   840   840 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 22:01:00.265  6225  6225 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@257024344 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@2466aac
+12-14 22:01:00.269  6225  6225 I ImeTracker: cl.duoc.mpazpro:4a999f4e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:01:00.359  6225  6388 I OpenGLRenderer: Davey! duration=1289ms; Flags=0, FrameTimelineVsyncId=44448, IntendedVsync=329027733351, Vsync=330077733309, InputEventId=0, HandleInputStart=330088667622, AnimationStart=330088671678, PerformTraversalsStart=330189746004, DrawStart=330214164454, FrameDeadline=330294399967, FrameInterval=330083840560, FrameStartTime=16666666, SyncQueued=330230133712, SyncStart=330308831360, IssueDrawCommandsStart=330320813108, SwapBuffers=330360351574, FrameCompleted=330395543525, DequeueBufferDuration=3305, QueueBufferDuration=127158, GpuCompleted=330395543525, SwapBuffersCompleted=330379183168, DisplayPresentTime=0, CommandSubmissionCompleted=330360351574,
+12-14 22:01:00.428   840   899 D EGL_emulation: app_time_stats: avg=143.19ms min=24.76ms max=505.56ms count=8
+12-14 22:01:00.598  2990  4075 I DialerTaskExecutor: com.android.voicemail.impl.scheduling.TaskExecutor$WorkerThreadHandler.handleMessage:221 executing task com.android.voicemail.impl.ActivationTask@82a5072 [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:00.598  2990  2990 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:41 Impression: VVM_ACTIVATION_STARTED
+12-14 22:01:00.615  2990  4075 I DialerPreOMigrationHandler: com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:00.631  6225  6225 I ImeTracker: cl.duoc.mpazpro:fc6cd6fb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:00.662   522  2479 I ImeTracker: cl.duoc.mpazpro:fc6cd6fb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 22:01:00.664  6225  6225 I ImeTracker: cl.duoc.mpazpro:942e332d: onHidden
+12-14 22:01:00.783  2990  4075 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.isCarrierAppInstalled:637 carrier app not installed in this device [CONTEXT ratelimit_period="1 MINUTES [skipped: 4]" ]
+12-14 22:01:00.784  2990  4075 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-14 22:01:00.792  2990  4075 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-14 22:01:00.809  2990  8114 I DialerRestVoicemailEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.rest.RestVoicemailEnabledFn.isEnabled:51 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 23]" ]
+12-14 22:01:00.809  2990  8114 I DialerCvvmEnabledFn: com.android.dialer.voicemail.service.impl.vvmclients.omtp.protocol.cvvm.CvvmEnabledFn.isEnabled:37 disabled by flag [CONTEXT ratelimit_period="1 MINUTES [skipped: 11]" ]
+12-14 22:01:01.027  2990  8114 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 22:01:01.028  2990  8114 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-14 22:01:01.043  2990  4075 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:01.043  2990  4075 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.updateVoicemailsWithIccId:477 conversion disabled [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:01.050  2990  4075 I DialerOmtpVvmCarrierConfigHelper: com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:01.053  2990  4075 I DialerVoicemailStatus: com.android.voicemail.impl.VoicemailStatus$Editor.apply:112 enter
+12-14 22:01:01.059  2990  4075 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.insertOrUpdateVoicemailStatus:196 enter
+12-14 22:01:01.184  2990  8114 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-14 22:01:01.184  2990  8114 I DialerVoicemailStatusDataServiceImpl: com.android.dialer.voicemailstatus.dataservice.impl.VoicemailStatusDataServiceImpl.lambda$insertOrUpdateVoicemailStatus$5:213 merged status: # kee@6600c263
+12-14 22:01:01.222  2990  4075 I DialerActivationTask: com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:339 sending an activation request [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:01.232  1052  1560 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-14 22:01:01.238  1052  1560 D SmsNumberUtils: destAddr is not formatted.
+12-14 22:01:01.238  1052  1560 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-14 22:01:01.344  6225  6267 D EGL_emulation: app_time_stats: avg=153.35ms min=26.71ms max=600.18ms count=8
+12-14 22:01:01.358  2990  4075 I DialerLogcatLoggingBindings: com.android.dialer.logging.logcat.LogcatLoggingBindings.logImpression:46 Impression: CVVM_SEND_VVM_SMS
+12-14 22:01:01.435   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 280/282 (recycle/alloc) - 7/282 (fetch/transfer)
+12-14 22:01:01.444   840   899 D EGL_emulation: app_time_stats: avg=40.81ms min=5.09ms max=131.48ms count=21
+12-14 22:01:01.540  6225  6225 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-14 22:01:01.540  6225  6225 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-14 22:01:01.864  2990  2990 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-14 22:01:02.358  6225  6267 D EGL_emulation: app_time_stats: avg=67.38ms min=30.26ms max=139.64ms count=12
+12-14 22:01:02.553  6225  6225 I Choreographer: Skipped 61 frames!  The application may be doing too much work on its main thread.
+12-14 22:01:02.736  6225  6232 I cl.duoc.mpazpro: Background concurrent copying GC freed 227384(8877KB) AllocSpace objects, 3(72KB) LOS objects, 49% free, 10MB/20MB, paused 15.849ms,12us total 778.342ms
+12-14 22:01:02.823  6225  6306 I OpenGLRenderer: Davey! duration=1248ms; Flags=0, FrameTimelineVsyncId=45020, IntendedVsync=331611066581, Vsync=332627733207, InputEventId=0, HandleInputStart=332644286068, AnimationStart=332644289974, PerformTraversalsStart=332644665650, DrawStart=332644838796, FrameDeadline=332861066531, FrameInterval=332643183887, FrameStartTime=16666666, SyncQueued=332786915775, SyncStart=332831279136, IssueDrawCommandsStart=332832041684, SwapBuffers=332844750238, FrameCompleted=332903830770, DequeueBufferDuration=48516130, QueueBufferDuration=279603, GpuCompleted=332884034514, SwapBuffersCompleted=332903830770, DisplayPresentTime=0, CommandSubmissionCompleted=332844750238,
+12-14 22:01:02.833  6225  6234 W System  : A resource failed to call release.
+12-14 22:01:03.165  6225  6254 I MPAZ_PASO: Docente: búsqueda libre en Wikipedia
+12-14 22:01:03.191  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-14 22:01:03.191  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:01:03.191  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:03.191  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:01:03.192  6225  6225 I ImeTracker: cl.duoc.mpazpro:30d0bd96: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:03.193  6225  6225 D InsetsController: show(ime(), fromIme=false)
+12-14 22:01:03.194  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:03.195  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+12-14 22:01:03.196  1576  1639 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:03.197  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:03.197  1576  1576 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-14 22:01:03.312  6225  6225 I ImeTracker: cl.duoc.mpazpro:51a235e6: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+12-14 22:01:03.313  6225  6225 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{f2824f4 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-14 22:01:03.314  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 117 ms
+12-14 22:01:03.315  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-14 22:01:03.315  1576  1576 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-14 22:01:03.315  1576  1576 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-14 22:01:03.315  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-14 22:01:03.316  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-14 22:01:03.316  1576  1576 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-14 22:01:03.317  1576  6440 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-14 22:01:03.319  1576  1576 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-14 22:01:03.321  1576  6440 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-14 22:01:03.370  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:01:03.376  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:03.378  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-14 22:01:03.378  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:01:03.378  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-14 22:01:03.383  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:01:03.384  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-14 22:01:03.384  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:01:03.384  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:01:03.386  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:03.394  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:03.394  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-14 22:01:03.394  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:03.394  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:01:03.394  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:03.395  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:01:03.395  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-14 22:01:03.396  6225  6267 D EGL_emulation: app_time_stats: avg=118.38ms min=24.44ms max=398.22ms count=8
+12-14 22:01:03.397  1576  1576 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-14 22:01:03.477  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:03.477  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:03.526  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:03.535  6225  6263 I okhttp.OkHttpClient: --> GET https://es.wikipedia.org/api/rest_v1/page/summary/Volc%C3%A1n
+12-14 22:01:03.572  6225  6263 I okhttp.OkHttpClient: <-- 200 https://es.wikipedia.org/api/rest_v1/page/summary/Volc%C3%A1n (30ms, unknown-length body)
+12-14 22:01:03.859  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:01:03.863  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:01:03.863  6225  6225 I ImeTracker: cl.duoc.mpazpro:51a235e6: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:01:03.892  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 287 ms
+12-14 22:01:03.907  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:03.987  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:03.988  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:03.998  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:04.055  1576  2092 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-14 22:01:04.095  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:01:04.121   522   829 I ImeTracker: cl.duoc.mpazpro:241a780c: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
+12-14 22:01:04.158  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=6 initialSelEnd=6 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-14 22:01:04.158  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:01:04.164  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:04.165  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:01:04.165  1576  1576 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797285663315, INPUT_SESSION=1797285663191, INPUT_VIEW_SESSION=1797285663195, IME_SESSION=1797285663315}], ending it now.
+12-14 22:01:04.165  1576  1576 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1797285663315, INPUT_SESSION=1797285663191, INPUT_VIEW_SESSION=1797285663195, IME_SESSION=1797285663315}], ending it now.
+12-14 22:01:04.169  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=6 initialSelEnd=6 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
+12-14 22:01:04.176  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:04.176  1576  1576 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+12-14 22:01:04.206  6225  6263 I okhttp.OkHttpClient: --> GET https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Volcano_scheme.svg/langes-330px-Volcano_scheme.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+12-14 22:01:04.217   335  8138 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10192 0}
+12-14 22:01:04.231   335  8139 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 22:01:04.232   335  8139 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742d44296a50
+12-14 22:01:04.232   335  8139 I resolv  : doQuery: rcode=0, ancount=2, return value=84
+12-14 22:01:04.249   335  8140 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 22:01:04.250   335  8140 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x742d44295550
+12-14 22:01:04.250   335  8140 I resolv  : doQuery: rcode=0, ancount=2, return value=72
+12-14 22:01:04.264  1576  1639 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:04.389  6225  6225 I ImeTracker: cl.duoc.mpazpro:30d0bd96: onShown
+12-14 22:01:04.396  6225  6267 D EGL_emulation: app_time_stats: avg=93.53ms min=30.01ms max=276.50ms count=10
+12-14 22:01:04.403  6225  6263 I okhttp.OkHttpClient: <-- 200 https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Volcano_scheme.svg/langes-330px-Volcano_scheme.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail (196ms, 47734-byte body)
+12-14 22:01:04.408  1576  1576 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 231 ms
+12-14 22:01:04.409  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+12-14 22:01:04.410  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:01:04.413  1576  1576 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-14 22:01:04.413  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-14 22:01:04.414  1576  1576 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-14 22:01:04.414  1576  1576 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-14 22:01:04.414  1576  1576 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=6 initialSelEnd=6 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-14 22:01:04.416  1576  1576 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+12-14 22:01:04.417  1576  1639 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-14 22:01:04.448  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+12-14 22:01:04.449  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+12-14 22:01:04.461  1576  6440 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+12-14 22:01:04.462  1576  6440 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+12-14 22:01:04.469  1576  1576 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+12-14 22:01:04.476  1576  1576 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-14 22:01:04.521  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:01:04.522  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+12-14 22:01:04.522  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+12-14 22:01:04.523  1576  1576 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+12-14 22:01:04.530  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:04.547  1576  1576 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+12-14 22:01:04.549  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+12-14 22:01:04.582  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:04.582  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:01:04.585  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:04.586  1576  1576 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+12-14 22:01:04.587  1576  1576 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-14 22:01:04.596  1576  1576 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+12-14 22:01:04.648  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:04.650  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:04.654  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:04.726  6225  6225 D InsetsController: show(ime(), fromIme=true)
+12-14 22:01:04.726  6225  6225 I ImeTracker: cl.duoc.mpazpro:241a780c: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:01:04.966  1576  1576 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-14 22:01:04.967  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:01:04.968  1576  2092 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+12-14 22:01:05.046  5905  5905 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:05.050  5905  5905 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:05.063  5905  5905 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 22:01:05.398  6225  6225 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-14 22:01:05.442  6225  6225 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@18870ed]
+12-14 22:01:05.446  6225  6225 I ImeTracker: cl.duoc.mpazpro:c2e4d9d8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-14 22:01:05.448  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+12-14 22:01:05.449  1576  1576 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-14 22:01:05.451  1576  1576 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+12-14 22:01:05.451  1576  1576 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+12-14 22:01:05.451  1576  1576 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+12-14 22:01:05.452  1576  1576 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+12-14 22:01:05.454  1576  1639 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+12-14 22:01:05.489  6225  6225 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@257024344 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@dce7b22
+12-14 22:01:05.495  1576  1882 D EGL_emulation: app_time_stats: avg=628.92ms min=345.36ms max=771.24ms count=3
+12-14 22:01:05.583  6225  6267 D EGL_emulation: app_time_stats: avg=144.98ms min=51.43ms max=257.21ms count=8
+12-14 22:01:05.683  1576  1590 I putmethod.latin: Background concurrent copying GC freed 265808(10MB) AllocSpace objects, 76(3892KB) LOS objects, 49% free, 12MB/25MB, paused 123us,24us total 1.270s
+12-14 22:01:05.700  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[16]
+12-14 22:01:05.701  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[16]
+12-14 22:01:05.702  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[20]
+12-14 22:01:05.702  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[16]
+12-14 22:01:05.702  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[20]
+12-14 22:01:05.702  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[16]
+12-14 22:01:05.703  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[20]
+12-14 22:01:05.704  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[16]
+12-14 22:01:05.704  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[20]
+12-14 22:01:05.704  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[16]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[16]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[16]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.705  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: 2023012316_en[7]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: tflite-nwp-be541314788c7304827a9710c3ac4edb[5]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: tflite-nwp-be541314788c7304827a9710c3ac4edb[5]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022051700_2[16]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2022101700_1[20]
+12-14 22:01:05.706  1576  1592 W SP      : File ref is being finalized but wasn't closed, file: main_en_840_2022102600_1[16]
+12-14 22:01:05.942  6225  6225 I ImeTracker: cl.duoc.mpazpro:5498cd3b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:05.969   522  2481 I ImeTracker: cl.duoc.mpazpro:5498cd3b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 22:01:05.970  6225  6225 I ImeTracker: cl.duoc.mpazpro:c2e4d9d8: onHidden
+12-14 22:01:06.055  6225  6225 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@18870ed]
+12-14 22:01:06.447   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 316/318 (recycle/alloc) - 7/318 (fetch/transfer)
+12-14 22:01:08.037   840   840 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-14 22:01:08.910  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@cl.duoc.mpazpro>
+12-14 22:01:09.780   840   840 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-14 22:01:09.950  6201  6221 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-14 22:01:09.950  6201  6221 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-14 22:01:09.950  6201  6221 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-14 22:01:09.950  6201  6221 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-14 22:01:09.950  6201  6221 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-14 22:01:09.950  6201  6221 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-14 22:01:09.950  6201  6221 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-14 22:01:09.950  6201  6221 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-14 22:01:09.950  6201  6221 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-14 22:01:09.950  6201  6221 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-14 22:01:10.140  6225  6267 D EGL_emulation: app_time_stats: avg=631.37ms min=48.27ms max=3888.59ms count=7
+12-14 22:01:10.475  6225  6225 I ImeTracker: cl.duoc.mpazpro:1d74e875: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+12-14 22:01:10.478  6225  6225 I ImeTracker: cl.duoc.mpazpro:1d74e875: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-14 22:01:10.483  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=cl.duoc.mpazpro fieldId=0 fieldName=null extras=null}, true)
+12-14 22:01:10.483  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-14 22:01:10.484  1576  1576 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-14 22:01:10.484  1576  1576 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 22:01:10.943  6225  6225 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@cl.duoc.mpazpro>
+12-14 22:01:11.160  6225  6267 D EGL_emulation: app_time_stats: avg=107.21ms min=42.49ms max=380.56ms count=9
+12-14 22:01:12.002   481  7753 D BufferPoolAccessor2.0: bufferpool2 0x7e787bc4e158 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 340/342 (recycle/alloc) - 7/342 (fetch/transfer)
+12-14 22:01:12.036  6225  6225 I Choreographer: Skipped 60 frames!  The application may be doing too much work on its main thread.
+12-14 22:01:12.187  6225  6267 D EGL_emulation: app_time_stats: avg=56.38ms min=25.73ms max=101.24ms count=15
+12-14 22:01:12.212  6225  6290 I OpenGLRenderer: Davey! duration=1126ms; Flags=0, FrameTimelineVsyncId=47290, IntendedVsync=341111066201, Vsync=342111066161, InputEventId=0, HandleInputStart=342128187262, AnimationStart=342128191408, PerformTraversalsStart=342128229855, DrawStart=342129818305, FrameDeadline=342194399491, FrameInterval=342126285167, FrameStartTime=16666666, SyncQueued=342139641950, SyncStart=342179661083, IssueDrawCommandsStart=342179970271, SwapBuffers=342266838923, FrameCompleted=342278016621, DequeueBufferDuration=6459, QueueBufferDuration=275938, GpuCompleted=342278016621, SwapBuffersCompleted=342277711029, DisplayPresentTime=0, CommandSubmissionCompleted=342266838923,
+12-14 22:01:12.551  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: PAUSED
+12-14 22:01:12.552  6225  6225 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.mpazpro.MainActivity@adfa0e2
+12-14 22:01:12.553   840   885 D SplashScreenView: Build android.window.SplashScreenView{3824de0 V.E...... ......ID 0,0-0,0}
+12-14 22:01:12.553   840   885 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-14 22:01:12.553   840   885 D SplashScreenView: Branding: view: android.view.View{d759899 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 22:01:12.605   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 22:01:12.872  6836  6861 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 22:01:13.382   522   541 W ziparchive: Unable to open '/data/app/~~ZIKCJBi53ONL8NyEUfWtCw==/cl.duoc.mpazpro.test-El8eo0sagzL8t17iF9OyQg==/base.dm': No such file or directory
+12-14 22:01:13.410   522   766 D ConnectivityService: releasing NetworkRequest [ REQUEST id=150, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ] (release request)
+12-14 22:01:13.411   522   766 I ConnectivityService: Update capabilities for net 101 : -FOREGROUND
+12-14 22:01:13.411  6225  6267 D OpenGLRenderer: endAllActiveAnimators on 0x743314e50750 (UnprojectedRipple) with handle 0x743384e3e4c0
+12-14 22:01:13.419   335  3250 I netd    : networkSetPermissionForNetwork(101, 1) <5.94ms>
+12-14 22:01:13.444   522   541 I ActivityTaskManager: Displayed cl.duoc.mpazpro.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +802ms
+12-14 22:01:13.453  6836  6836 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-14 22:01:13.468   399   399 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-14 22:01:13.631  1665  1665 I ContentCaptureHelper: Setting logging level to DEBUG
+12-14 22:01:13.631  1665  1665 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-14 22:01:13.638  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: STOPPED
+12-14 22:01:13.638  6225  6225 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.mpazpro.MainActivity@adfa0e2
+12-14 22:01:13.815  3582  3582 W BcSmartspaceCard: No title view to update
+12-14 22:01:13.816  3582  3582 I BcSmartspaceCard: setFormattedContentDescription: text=null, iconDescription=null, contentDescription=null
+12-14 22:01:13.836   840   884 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@37e2555
+12-14 22:01:13.883   522  2481 W InputManager-JNI: Input channel object '77acbc3 Splash Screen cl.duoc.mpazpro.test (client)' was disposed without first being removed with the input manager!
+12-14 22:01:13.921  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-14 22:01:13.924  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+12-14 22:01:13.927  1028  1330 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+12-14 22:01:13.986  1650  1650 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+12-14 22:01:13.986  1650  2303 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+12-14 22:01:13.987  1650  2303 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+12-14 22:01:14.277  3582  3582 W TextView: onProvideContentCaptureStructure(): calling assumeLayout()
+12-14 22:01:14.293  3582  3606 I OpenGLRenderer: Davey! duration=787ms; Flags=1, FrameTimelineVsyncId=48117, IntendedVsync=343577732769, Vsync=343577732769, InputEventId=0, HandleInputStart=343585144608, AnimationStart=343585144898, PerformTraversalsStart=343585145098, DrawStart=344044150125, FrameDeadline=343594399435, FrameInterval=343585141383, FrameStartTime=16666666, SyncQueued=344045082684, SyncStart=344046448595, IssueDrawCommandsStart=344046637795, SwapBuffers=344246074930, FrameCompleted=344366941807, DequeueBufferDuration=4307, QueueBufferDuration=6812380, GpuCompleted=344366869239, SwapBuffersCompleted=344366941807, DisplayPresentTime=0, CommandSubmissionCompleted=344246074930,
+12-14 22:01:14.296   522  1644 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-14 22:01:14.362  6225  6225 D LifecycleMonitor: Lifecycle status change: cl.duoc.mpazpro.MainActivity@adfa0e2 in: DESTROYED
+12-14 22:01:14.363  3582  3683 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=21, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@a096595
+12-14 22:01:14.363  6225  6225 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-14 22:01:14.363  6225  6225 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6d775c2
+12-14 22:01:14.368  6225  6254 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@e8e647e]
+12-14 22:01:14.410  1649  1942 I AiAiEcho: Predicting[0]:
+12-14 22:01:14.410  1649  1942 I AiAiEcho: EchoTargets:
+12-14 22:01:14.410  1649  1942 I AiAiEcho: Filtered by AiAi flag check:
+12-14 22:01:14.411  1649  1942 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+12-14 22:01:14.411  1649  1942 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 22:01:14.416  1665  1665 I A       : Constructor was called
+12-14 22:01:14.417  1665  1665 I A       : No savedInstanceState.
+12-14 22:01:14.417  1665  1665 I A       : makeRequest: subscribing to new source
+12-14 22:01:14.419  1665  1665 I A       : OnCreate Was Called
+12-14 22:01:14.490  3582  3582 W TextView: onProvideContentCaptureStructure(): calling assumeLayout()
+12-14 22:01:14.495  1665  1665 I A       : getMinusOnePromotion
+12-14 22:01:14.631   522   954 W system_server: Long monitor contention with owner android.anim (545) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=3 in void com.android.server.wm.WindowManagerService$LocalService.setAccessibilityIdToSurfaceMetadata(android.os.IBinder, int) for 233ms
+12-14 22:01:14.646   522   954 W InputManager-JNI: Input channel object '81f57b8 cl.duoc.mpazpro/cl.duoc.mpazpro.MainActivity (client)' was disposed without first being removed with the input manager!
+12-14 22:01:14.663  6225  6225 I Choreographer: Skipped 59 frames!  The application may be doing too much work on its main thread.
+12-14 22:01:14.668  1665  2293 I A       : #enqueuePeriodicJob: running = false
+12-14 22:01:14.669  1665  2293 I A       : #scheduledRefresh: enable_prod_refresh is true but we have no valid refresh schedule
+12-14 22:01:14.761  6225  6254 I TestRunner: finished: e_diccionarioApiExterna(cl.duoc.mpazpro.FlujosEftTest)

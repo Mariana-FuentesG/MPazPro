@@ -1,0 +1,276 @@
+# 2026-12-14T22:01:17.001727429Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 5
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "FlujosEftTest"
+    test_package: "cl.duoc.mpazpro"
+    test_method: "a_registroDeUsuario"
+    start_time {
+      seconds: 1797285468
+      nanos: 947000000
+    }
+    end_time {
+      seconds: 1797285535
+      nanos: 499000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-cl.duoc.mpazpro.FlujosEftTest-a_registroDeUsuario.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "FlujosEftTest"
+    test_package: "cl.duoc.mpazpro"
+    test_method: "b_recuperarPin"
+    start_time {
+      seconds: 1797285535
+      nanos: 909000000
+    }
+    end_time {
+      seconds: 1797285574
+      nanos: 831000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-cl.duoc.mpazpro.FlujosEftTest-b_recuperarPin.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "FlujosEftTest"
+    test_package: "cl.duoc.mpazpro"
+    test_method: "c_apoderadoYPerfil"
+    start_time {
+      seconds: 1797285574
+      nanos: 937000000
+    }
+    end_time {
+      seconds: 1797285599
+      nanos: 499000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-cl.duoc.mpazpro.FlujosEftTest-c_apoderadoYPerfil.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "FlujosEftTest"
+    test_package: "cl.duoc.mpazpro"
+    test_method: "d_cuatroRoles"
+    start_time {
+      seconds: 1797285599
+      nanos: 579000000
+    }
+    end_time {
+      seconds: 1797285633
+      nanos: 774000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-cl.duoc.mpazpro.FlujosEftTest-d_cuatroRoles.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "FlujosEftTest"
+    test_package: "cl.duoc.mpazpro"
+    test_method: "e_diccionarioApiExterna"
+    start_time {
+      seconds: 1797285633
+      nanos: 781000000
+    }
+    end_time {
+      seconds: 1797285674
+      nanos: 972000000
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/logcat-cl.duoc.mpazpro.FlujosEftTest-e_diccionarioApiExterna.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/home/runner/work/MPazPro/MPazPro/app/build/outputs/androidTest-results/connected/debug/emulator-5554 - 14/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

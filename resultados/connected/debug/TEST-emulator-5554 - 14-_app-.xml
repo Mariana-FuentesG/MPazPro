@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="cl.duoc.mpazpro.FlujosEftTest" tests="5" failures="0" errors="0" skipped="0" time="207.953" timestamp="2026-12-14T22:01:16" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="a_registroDeUsuario" classname="cl.duoc.mpazpro.FlujosEftTest" time="66.596" />
+  <testcase name="b_recuperarPin" classname="cl.duoc.mpazpro.FlujosEftTest" time="38.923" />
+  <testcase name="c_apoderadoYPerfil" classname="cl.duoc.mpazpro.FlujosEftTest" time="24.572" />
+  <testcase name="d_cuatroRoles" classname="cl.duoc.mpazpro.FlujosEftTest" time="34.199" />
+  <testcase name="e_diccionarioApiExterna" classname="cl.duoc.mpazpro.FlujosEftTest" time="41.196" />
+</testsuite>
