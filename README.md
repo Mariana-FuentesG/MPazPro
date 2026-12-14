@@ -235,9 +235,9 @@ Paso a paso completo (Android Studio o consola) y verificación de la firma: [`d
 
 ## 7. Evidencia de trabajo colaborativo
 
-- **Commits por integrante:** `https://github.com/<usuario>/<repositorio>/graphs/contributors` y `git shortlog -sn` (pegar aquí la captura).
+- **Commits por integrante:** [Insights → Contributors](https://github.com/Mariana-FuentesG/MPazPro/graphs/contributors) e [historial de commits](https://github.com/Mariana-FuentesG/MPazPro/commits/Prueba-FullStack) (en consola: `git shortlog -sn`).
 - **Trello:** tarjetas con responsable, checklist y fecha por cada tarea de [`docs/PLANIFICACION.md`](docs/PLANIFICACION.md).
-- **Issues:** cada funcionalidad del EFT se abrió como *issue* en GitHub y se cerró con el commit que la resuelve (`Closes #N`).
+- **Issues:** cada funcionalidad del EFT se registró como [issue en GitHub](https://github.com/Mariana-FuentesG/MPazPro/issues?q=is%3Aissue) y se cerró indicando el commit y las pruebas que la respaldan.
 
 ## Programación orientada a objetos (POO)
 

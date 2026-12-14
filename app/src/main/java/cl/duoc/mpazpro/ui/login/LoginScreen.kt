@@ -49,6 +49,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cl.duoc.mpazpro.data.local.entity.UsuarioEntity
 import cl.duoc.mpazpro.domain.model.Rol
+import cl.duoc.mpazpro.ui.components.LogoMPaz
 import cl.duoc.mpazpro.ui.components.BotonGrande
 import cl.duoc.mpazpro.ui.components.CampoValidado
 import cl.duoc.mpazpro.ui.mpazViewModel
@@ -80,7 +81,7 @@ fun LoginScreen(alIngresar: (Rol) -> Unit, alRegistrarse: () -> Unit, alRecupera
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(18.dp),
         ) {
-            Text("📚⭐", style = MaterialTheme.typography.displaySmall)
+            LogoMPaz(animado = true)
             Text("MPAZ PRO 2.º", style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.primary)
             Text(
                 "Prototipo con datos ficticios",

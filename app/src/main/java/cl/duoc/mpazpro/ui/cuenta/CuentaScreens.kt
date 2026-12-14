@@ -74,6 +74,7 @@ import cl.duoc.mpazpro.domain.model.Rol
 import cl.duoc.mpazpro.ui.components.BarraSuperior
 import cl.duoc.mpazpro.ui.components.BotonGrande
 import cl.duoc.mpazpro.ui.components.CampoValidado
+import cl.duoc.mpazpro.ui.components.LogoMPaz
 import cl.duoc.mpazpro.ui.mpazViewModel
 
 // =================================== REGISTRO ===================================
@@ -91,7 +92,11 @@ fun RegistroScreen(alVolver: () -> Unit, alRegistrado: () -> Unit) {
                 .graphicsLayer { translationX = sacudida },
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            Text("¿Cómo usarás MPAZ PRO?", style = MaterialTheme.typography.titleMedium)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                LogoMPaz(tamano = 56.dp)
+                Spacer(Modifier.width(12.dp))
+                Text("¿Cómo usarás MPAZ PRO?", style = MaterialTheme.typography.titleMedium)
+            }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OpcionesCuenta.rolesRegistrables.forEach { rol ->
                     FilterChip(
@@ -200,7 +205,7 @@ fun RecuperarScreen(alVolver: () -> Unit) {
             ) {
                 when (paso) {
                     RecuperarState.Paso.CORREO -> {
-                        Text("🔑", style = MaterialTheme.typography.displaySmall)
+                        LogoMPaz(tamano = 80.dp)
                         Text("Escribe el correo de tu cuenta. Te haremos tu pregunta de seguridad.", style = MaterialTheme.typography.bodyLarge)
                         CampoValidado(
                             ui.correo, vm::correo, "Correo", Icons.Filled.Email, ui.error(CampoCuenta.CORREO),
