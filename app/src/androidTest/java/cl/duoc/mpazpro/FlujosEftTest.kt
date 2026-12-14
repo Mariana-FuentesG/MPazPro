@@ -73,6 +73,8 @@ class FlujosEftTest {
 
     @Test fun a_registroDeUsuario() {
         esperarTexto("Crear cuenta")
+        esperar(hasContentDescription("Logo de MPAZ PRO 2.º"))
+        captura("00_ingreso_logo")
         boton("Crear cuenta").performScrollTo().performClick()
         esperarTexto("¿Cómo usarás MPAZ PRO?")
 
