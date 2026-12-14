@@ -22,7 +22,7 @@ import androidx.compose.ui.unit.dp
 import cl.duoc.mpazpro.R
 
 /**
- * Logo propio del equipo (libro abierto con estrella, res/drawable/ic_launcher_foreground.xml)
+ * Logo propio del equipo (libro abierto con una línea de color por asignatura y estrella de logro, res/drawable/ic_launcher_foreground.xml)
  * sobre el color de marca. Es el mismo diseño del ícono de la app.
  * Con [animado] entra con un pequeño "rebote".
  */
@@ -39,7 +39,7 @@ fun LogoMPaz(tamano: Dp = 112.dp, animado: Boolean = false, modifier: Modifier =
         Image(
             painter = painterResource(R.drawable.ic_launcher_foreground),
             contentDescription = "Logo de MPAZ PRO 2.º",
-            modifier = Modifier.size(tamano * 1.35f), // el dibujo tiene margen de ícono adaptativo
+            modifier = Modifier.size(tamano * 1.4f), // el dibujo tiene margen de ícono adaptativo
         )
     }
 }
